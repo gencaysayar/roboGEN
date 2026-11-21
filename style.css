@@ -255,3 +255,50 @@ body {
     color: #888; 
     font-size: 14px;
 }
+
+
+
+@media (max-width: 768px) {
+    
+    .ust_menu {
+        flex-direction: column;/*navbarı alt alta dizdik*/
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .kategoriler ul {
+        flex-wrap: wrap; /*alt satıra geçmek için*/
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .afis {
+        flex-direction: column-reverse; 
+        padding: 30px 20px;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .afis_metin h1 {
+        font-size: 28px; 
+    }
+
+    .afis_gorsel {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .kart_izgarasi {
+        grid-template-columns: repeat(1, 1fr); 
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .footer_icerik {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    
+}

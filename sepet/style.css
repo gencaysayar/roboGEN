@@ -1,0 +1,73 @@
+.sepet_bolumu {
+    padding: 40px 50px;
+}
+
+.sepet_tablosu {
+    width: 100%;
+    border-collapse: collapse; /*hücre kenarlıklarını birleştirip tek çizgi yapar*/
+    margin-top: 25px;
+}
+
+.sepet_tablosu th {
+    background-color: var(--pembe_koyu);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.sepet_tablosu td {
+    padding: 15px;
+    border-bottom: 1px solid var(--kutu_cercevesi);
+}
+
+.sil_butonu {
+    background-color: #cd0000;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.sepet_ozet {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: var(--kutu_cercevesi);
+    border-radius: 10px;
+    text-align: right;
+}
+
+.sepet_ozet p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.onayla_butonu {
+    background-color: var(--pembe_koyu);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.onayla_butonu:hover {
+    background-color: var(--pembe);
+}
+
+@media (max-width: 768px) {
+    .sepet_bolumu {
+        padding: 20px;
+    }
+
+    .sepet_tablosu th, .sepet_tablosu td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .sepet_ozet {
+        text-align: center;
+    }
+}

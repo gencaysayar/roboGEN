@@ -1,0 +1,52 @@
+.iletisim_bolumu {
+    padding: 40px 50px;
+}
+
+.iletisim_kutusu {
+    display: flex;
+    gap: 40px;
+    background-color: var(--kutu_cercevesi);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.iletisim_bilgi, .iletisim_form {
+    flex: 1;/*iletişim bilgi ve form 50 50 paylaştırdık*/
+}
+
+.iletisim_kutusu h3 {
+    color: var(--pembe);
+}
+
+.iletisim_bilgi i {
+    color: var(--pembe);
+    margin-right: 10px;
+}
+
+.iletisim_form input, .iletisim_form textarea{
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--pembe_koyu);
+    border-radius: 5px;
+}
+
+.gonder_butonu {
+    background-color: var(--pembe_koyu);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;/*buton gibi tıklanır yapar*/ 
+}
+
+.gonder_butonu:hover {
+    background-color: var(--pembe);
+}
+
+
+@media (max-width: 768px){
+    .iletisim_kutusu {
+            flex-direction: column;/*alt alta dizer*/
+        }
+    }

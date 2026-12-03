@@ -295,7 +295,7 @@ body {
     }
 
     .footer_icerik {
-        flex-direction: column;
+        flex-direction: column;/*yukarıdan asagı dizmek için*/
         text-align: center;
         gap: 40px;
     }

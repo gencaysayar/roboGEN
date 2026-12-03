@@ -47,6 +47,6 @@
 
 @media (max-width: 768px){
     .iletisim_kutusu {
-            flex-direction: column;/*alt alta dizer*/
+            flex-direction: column;
         }
     }

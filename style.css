@@ -69,13 +69,13 @@ body {
 
 .afis_metin p {
     font-size: 18px;
-    line-height: 1.6;
+    line-height: 1,6;
     margin-bottom: 25px;
     color: var(--yazi);
 }
 
 .afis_butonu {
-    display: inline-block;
+    display: inline-block;/*satır içi eleman olamasını engeller*/
     background-color: var(--pembe_koyu);
     color: white;
     text-decoration: none;
@@ -146,7 +146,7 @@ body {
 }
 /*2.hafta efekt eklendi*/
 .sepete_ekle_butonu:hover {
-    background-color: var(--pembe_koyu);
+    background-color: var(--pembe);
 }
 
 .sepet {
@@ -171,7 +171,7 @@ body {
 }
 
 .sepet-sayaci {
-   justify-content: center;
+    justify-content: center;
     top: 0;            
     right: 0;           
     background-color: black;
@@ -198,7 +198,7 @@ body {
 }
 
 .footer_sutun {
-    flex: 1; /*Sütunların eşit genişlikte olmasını sağlar*/
+    flex: 1; /*sütunların eşit genişlikte olmasını sağlar*/
 }
 
 .footer_sutun i {
@@ -273,7 +273,7 @@ body {
     }
 
     .afis {
-        flex-direction: column-reverse; 
+        flex-direction: column-reverse; /*asagıdan yukarıya ters sırada dizer*/
         padding: 30px 20px;
         margin: 20px;
         text-align: center;

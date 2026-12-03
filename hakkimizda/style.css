@@ -36,7 +36,7 @@
 
 @media (max-width: 768px){
     .vizyon_kutusu {
-        flex-direction: column;/*elamanları altalta dize*/
+        flex-direction: column;/*elamanları altalta dizer*/
         text-align: center;/*yatayda ortalar*/
     }
 }

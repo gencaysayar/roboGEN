@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "ad": "ESP32-S2 Mini Wi-Fi Geliştirme Kartı",
+    "kategori": "Modüller",
+    "fiyat": 165,
+    "resim": "resimler/esp32-s2-mini.png"
+  },
+  {
+    "id": 2,
+    "ad": "ESP32-C3 Mini Bluetooth & Wi-Fi Kartı",
+    "kategori": "Modüller",
+    "fiyat": 145,
+    "resim": "resimler/esp32-c3-mini.png"
+  },
+  {
+    "id": 3,
+    "ad": "ESP32-C6 Wi-Fi 6 ve Zigbee Geliştirme Kartı",
+    "kategori": "Modüller",
+    "fiyat": 290,
+    "resim": "resimler/esp32-c6-devkit.png"
+  },
+  {
+    "id": 4,
+    "ad": "Arduino Leonardo R3 (ATmega32U4)",
+    "kategori": "Modüller",
+    "fiyat": 310,
+    "resim": "resimler/arduino-leonardo-r3.png"
+  },
+  {
+    "id": 5,
+    "ad": "Arduino Uno R3 CH340 Klon",
+    "kategori": "Modüller",
+    "fiyat": 240,
+    "resim": "resimler/arduino-uno-r3.png"
+  },
+  {
+    "id": 6,
+    "ad": "Raspberry Pi Pico W Kablosuz Kart",
+    "kategori": "Modüller",
+    "fiyat": 275,
+    "resim": "resimler/raspberry-pi-pico-w.png"
+  },
+  {
+    "id": 7,
+    "ad": "HC-SR04 Ultrasonik Mesafe Sensörü",
+    "kategori": "Sensörler",
+    "fiyat": 65,
+    "resim": "resimler/hc-sr04-ultrasonik.png"
+  },
+  {
+    "id": 8,
+    "ad": "MPU6050 6 Eksen İvmeölçer ve Gyro Sensörü",
+    "kategori": "Sensörler",
+    "fiyat": 95,
+    "resim": "resimler/mpu6050-gyro-ivme.png"
+  },
+  {
+    "id": 9,
+    "ad": "DHT22 Hassas Sıcaklık ve Nem Sensörü",
+    "kategori": "Sensörler",
+    "fiyat": 120,
+    "resim": "resimler/dht22-sicaklik-nem.png"
+  },
+  {
+    "id": 10,
+    "ad": "BMP280 Barometrik Basınç ve İrtifa Sensörü",
+    "kategori": "Sensörler",
+    "fiyat": 85,
+    "resim": "resimler/bmp280-basinc-sensoru.png"
+  },
+  {
+    "id": 11,
+    "ad": "TCRT5000 Kızılötesi Çizgi İzleyen Sensör",
+    "kategori": "Sensörler",
+    "fiyat": 45,
+    "resim": "resimler/tcrt5000-cizgi-sensoru.png"
+  },
+  {
+    "id": 12,
+    "ad": "VS1838B Kızılötesi (IR) Alıcı Sensör Modülü",
+    "kategori": "Sensörler",
+    "fiyat": 35,
+    "resim": "resimler/vs1838b-ir-alici.png"
+  },
+  {
+    "id": 13,
+    "ad": "HC-SR501 PIR Hareket Algılama Sensörü",
+    "kategori": "Sensörler",
+    "fiyat": 70,
+    "resim": "resimler/hc-sr501-pir-hareket.png"
+  },
+  {
+    "id": 14,
+    "ad": "MQ-2 Yanıcı Gaz ve Duman Sensörü",
+    "kategori": "Sensörler",
+    "fiyat": 80,
+    "resim": "resimler/mq2-gaz-duman-sensoru.png"
+  },
+  {
+    "id": 15,
+    "ad": "433MHz RF Alıcı ve Verici Modül Seti",
+    "kategori": "Modüller",
+    "fiyat": 60,
+    "resim": "resimler/rf-433mhz-alici-verici.png"
+  },
+  {
+    "id": 16,
+    "ad": "L298N Çift Kanallı DC Motor Sürücü Kartı",
+    "kategori": "Modüller",
+    "fiyat": 115,
+    "resim": "resimler/l298n-motor-surucu.png"
+  },
+  {
+    "id": 17,
+    "ad": "SG90 9g Mikro Servo Motor",
+    "kategori": "Modüller",
+    "fiyat": 75,
+    "resim": "resimler/sg90-mikro-servo.png"
+  },
+  {
+    "id": 18,
+    "ad": "0.96 İnç I2C OLED Ekran Modülü (128x64)",
+    "kategori": "Modüller",
+    "fiyat": 130,
+    "resim": "resimler/oled-ekran-096-i2c.png"
+  },
+  {
+    "id": 19,
+    "ad": "OV7670 CMOS Kamera Sensör Modülü",
+    "kategori": "Sensörler",
+    "fiyat": 195,
+    "resim": "resimler/ov7670-kamera-modulu.png"
+  },
+  {
+    "id": 20,
+    "ad": "10K Lineer Potansiyometre ve Buton Seti",
+    "kategori": "Modüller",
+    "fiyat": 55,
+    "resim": "resimler/potansiyometre-buton-set.png"
+  }
+]

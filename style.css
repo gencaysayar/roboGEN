@@ -124,6 +124,7 @@ body {
 }
 
 .urun_karti img {
+    object-fit: contain;
     width: 100%; 
     border-radius: 8px;
     transition: transform 0.3s, box-shadow 0.3s;
@@ -151,6 +152,7 @@ body {
 
 .sepet {
     position: fixed; 
+    align-items: center;
     bottom: 30px;    
     right: 30px;     
     background-color: var(--pembe);
@@ -166,19 +168,27 @@ body {
     transform: scale(1.1);
 }
 
+/*6.hafta resim ikona çevrildi*/
 .sepet_ikonu {
-    width: 35px; 
-}
-
-.sepet-sayaci {
-    justify-content: center;
-    top: 0;            
-    right: 0;           
-    background-color: black;
+    font-size: 30px;
     color: white;
-    padding: 5px 10px;
+}
+/*sayaç esteik açıdan tekrardan düzenlendi*/
+.sepet_sayaci {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 26px;
+    height: 26px;
+    background-color: var(--pembe_koyu); 
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
     border-radius: 50%;
-    font-weight: bold;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 /*3.hafta footer*/

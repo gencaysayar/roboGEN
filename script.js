@@ -55,12 +55,72 @@ function kartlariYazdir(kutu, urunListesi, yol) {
         `;
     });
 
-    kutu.querySelectorAll(".sepete_ekle_butonu").forEach(function (buton) {
+    butonBagla(kutu, urunListesi);
+}
+
+function butonBagla(kutu, urunListesi) {
+    kutu.querySelectorAll(".sepete_ekle_butonu").forEach(function (buton, sira) {
         buton.addEventListener("click", function () {
-            console.log("Sepete Ekle butonuna tıklandı!");
+            sepeteEkle(urunListesi[sira]);
+            buton.textContent = "Eklendi";
+            setTimeout(() => buton.textContent = "Sepete Ekle", 1000);
         });
     });
 }
+
+function sepeteEkle(urun) {
+    const sepet = JSON.parse(localStorage.getItem("sepet")) || [];
+    const varMi = sepet.find(u => u.id === urun.id);
+
+    if (varMi) {
+        varMi.adet += 1;
+    } else {
+        sepet.push({
+            id: urun.id,
+            ad: urun.ad,
+            fiyat: urun.fiyat,
+            resim: urun.resim,
+            adet: 1
+        });
+    }
+
+    localStorage.setItem("sepet", JSON.stringify(sepet));
+    sayacGuncelle();
+    bildirimGoster(urun.ad + " sepete eklendi!");
+}
+
+function sayacGuncelle() {
+    const sepet = JSON.parse(localStorage.getItem("sepet")) || [];
+    let toplam = 0;
+
+    sepet.forEach(function (urun) {
+        toplam += urun.adet;
+    });
+
+    document.querySelectorAll(".sepet_sayaci").forEach(function (sayac) {
+        sayac.textContent = toplam;
+    });
+}
+
+function bildirimGoster(mesaj) {
+    let kutu = document.querySelector(".bildirim_kutusu");
+
+    if (!kutu) {
+        kutu = document.createElement("div");
+        kutu.className = "bildirim_kutusu";
+        document.body.appendChild(kutu);
+    }
+
+    kutu.textContent = mesaj;
+    kutu.classList.add("goster");
+
+    clearTimeout(kutu.zamanlayici);
+    kutu.zamanlayici = setTimeout(() => {
+        kutu.classList.remove("goster");
+    }, 2000);
+
+}
+sayacGuncelle();
 
 const anasayfaKutu = document.getElementById("anasayfa_urunler");
 if (anasayfaKutu) {

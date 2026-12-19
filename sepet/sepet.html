@@ -27,37 +27,24 @@
     <main class="sepet_bolumu">
         <h2 style="text-align: center; color: var(--pembe_koyu);">Alışveriş Sepetim</h2>
 
-        <table class="sepet_tablosu">
-            <thead>
-                <tr>
-                    <th>Ürün</th>
-                    <th>Birim Fiyat</th>
-                    <th>Adet</th>
-                    <th>Toplam</th>
-                    <th>İşlem</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>ESP32</td>
-                    <td>180 TL</td>
-                    <td>2</td>
-                    <td>360 TL</td>
-                    <td><button class="sil_butonu">Sil</button></td>
-                </tr>
-                <tr>
-                    <td>Ultrasonik Sensör</td>
-                    <td>65 TL</td>
-                    <td>1</td>
-                    <td>65 TL</td>
-                    <td><button class="sil_butonu">Sil</button></td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="tablo_kapsayici">
+            <table class="sepet_tablosu">
+                <thead>
+                    <tr>
+                        <th>Ürün</th>
+                        <th>Birim Fiyat</th>
+                        <th>Adet</th>
+                        <th>Toplam</th>
+                        <th>İşlem</th>
+                    </tr>
+                </thead>
+                <tbody id="sepet_govde" data-yol="../"></tbody>
+            </table>
+        </div>
 
         <div class="sepet_ozet">
-            <p><strong>Genel Toplam:</strong> 425 TL</p>
-            <button class="onayla_butonu">Siparişi Tamamla</button>
+            <p><strong>Genel Toplam:</strong> <span id="genel_toplam">0 TL</span></p>
+            <button class="onayla_butonu" id="siparis_onayla">Siparişi Tamamla</button>
         </div>
     </main>
 

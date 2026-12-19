@@ -176,3 +176,107 @@ if (afisResim) {
 
     afisResim.addEventListener("click", afisDegistir);
 }
+
+// === SEPET TABLOSU (8. HAFTA) ===
+const sepetGovde = document.getElementById("sepet_govde");      
+const toplamYazi = document.getElementById("genel_toplam");    
+const onaylaBtn = document.getElementById("siparis_onayla");  
+
+function sepetiCiz() {
+    if (!sepetGovde) return;                                    
+
+    const sepet = JSON.parse(localStorage.getItem("sepet")) || []; 
+    const yol = sepetGovde.dataset.yol || "";                   
+    sepetGovde.innerHTML = "";                                 
+
+    if (sepet.length === 0) {                                  
+        sepetGovde.innerHTML = `<tr><td colspan="5">Sepetiniz şu an boş</td></tr>`; 
+        if (toplamYazi) toplamYazi.textContent = "0 TL";       
+        return;                                               
+    }
+
+    let genelToplam = 0;                                        
+
+    sepet.forEach(function (urun) {                            
+        const satirToplam = urun.fiyat * urun.adet;            
+        genelToplam += satirToplam;
+
+        sepetGovde.innerHTML += `
+            <tr>
+                <td class="urun_hucre">
+                    <img src="${yol}${urun.resim}" alt="${urun.ad}" class="sepet_resim">
+                    ${urun.ad}
+                </td>
+                <td>${urun.fiyat} TL</td>
+                <td>
+                    <button class="adet_btn azalt">-</button>
+                    <span class="adet_sayi">${urun.adet}</span>
+                    <button class="adet_btn artir">+</button>
+                </td>
+                <td>${satirToplam} TL</td>
+                <td><button class="sil_butonu">Sil</button></td>
+            </tr>
+        `;
+    });
+
+    if (toplamYazi) toplamYazi.textContent = genelToplam + " TL"; 
+    tabloBagla();                                                 
+}
+
+function tabloBagla() {
+    sepetGovde.querySelectorAll(".azalt").forEach(function (btn, sira) { 
+        btn.addEventListener("click", () => adetDegis(sira, -1));      
+    });
+
+    sepetGovde.querySelectorAll(".artir").forEach(function (btn, sira) { 
+        btn.addEventListener("click", () => adetDegis(sira, 1));         
+    });
+
+    sepetGovde.querySelectorAll(".sil_butonu").forEach(function (btn, sira) { 
+        btn.addEventListener("click", () => urunSil(sira));         
+    });
+}
+
+function adetDegis(sira, fark) {
+    const sepet = JSON.parse(localStorage.getItem("sepet")) || [];
+    if (!sepet[sira]) return;
+
+    sepet[sira].adet += fark;                                    
+
+    if (sepet[sira].adet <= 0) {                                 
+        sepet.splice(sira, 1);                                   
+    }
+
+    localStorage.setItem("sepet", JSON.stringify(sepet));         
+    sepetiCiz();                                                   
+    sayacGuncelle();                                               
+}
+
+function urunSil(sira) {
+    const sepet = JSON.parse(localStorage.getItem("sepet")) || []; 
+    if (!sepet[sira]) return;                                     
+
+    const silinenAd = sepet[sira].ad;                          
+    sepet.splice(sira, 1);        
+
+    localStorage.setItem("sepet", JSON.stringify(sepet));          
+    sepetiCiz();                                                  
+    sayacGuncelle();                                              
+    bildirimGoster(silinenAd + " sepetten çıkarıldı.");            
+}
+
+if (onaylaBtn) {                                                   
+    onaylaBtn.addEventListener("click", function () {         
+        const sepet = JSON.parse(localStorage.getItem("sepet")) || [];
+        if (sepet.length === 0) {                                 
+            bildirimGoster("Sepetiniz boş");                    
+            return;                                             
+        }
+        localStorage.removeItem("sepet");                          
+        sepetiCiz();                                              
+        sayacGuncelle();                                           
+        bildirimGoster("Siparişiniz başarıyla alındı");         
+    });
+}
+
+sepetiCiz();                                                  

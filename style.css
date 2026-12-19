@@ -213,6 +213,41 @@ body {
     transform: translateY(0);
 }
 
+.tablo_kapsayici {
+    overflow-x: auto;
+}
+
+.urun_hucre {
+    text-align: left;
+    white-space: nowrap;
+}
+
+.sepet_resim {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+.adet_btn {
+    color: var(--arka_plan);
+    padding: 4px 10px;
+    cursor: pointer;
+    border: 1px solid;
+    background: var(--pembe);
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.adet_sayi {
+    text-align: center;
+    color: var(--pembe);
+    display: inline-block;
+    min-width: 24px;
+    font-weight: bold;
+}
+
 /*3.hafta footer*/
 .site_footer {
     background-color: var(--yazi); 

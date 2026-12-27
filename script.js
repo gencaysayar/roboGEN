@@ -177,7 +177,6 @@ if (afisResim) {
     afisResim.addEventListener("click", afisDegistir);
 }
 
-// === SEPET TABLOSU (8. HAFTA) ===
 const sepetGovde = document.getElementById("sepet_govde");      
 const toplamYazi = document.getElementById("genel_toplam");    
 const onaylaBtn = document.getElementById("siparis_onayla");  
